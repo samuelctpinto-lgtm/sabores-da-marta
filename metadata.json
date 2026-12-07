@@ -1,0 +1,6 @@
+{
+  "name": "Sabores da Marta",
+  "description": "Vitrine digital de doces e salgados artesanais com painel administrativo e banco de dados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
